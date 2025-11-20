@@ -1,6 +1,6 @@
 
 
-const Numbers = () => {
+const Number = () => {
   const table = [];
 
   for (let i = 1; i <= 10; i++) {
@@ -19,4 +19,4 @@ const Numbers = () => {
   );
 };
 
-export default Numbers;
+export default Number;

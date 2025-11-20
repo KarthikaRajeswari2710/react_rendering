@@ -1,34 +1,27 @@
+import { Route, Routes } from "react-router-dom";
+import Boolean from "./Boolean";
+import Number from "./number";
+import Navbar from "./Navbar";
+import Homepage from "./Homepage";
+import String from "./string";
 
-import Boolean from "./Boolen"
-import Numbers from "./number"
-import String from "./string"
-const App =()=>{
-    
-    const moviename = "DADA"
-      const year = 2023
-    
-      return(
-    
-        <>
-    
-         <header>
-           <div className="title">
-            <h1 className='titlename'>{moviename}{year}</h1>
-          </div>
-        </header>
-        <String/>
-        
-         <section>
-          <Boolean/>
-        </section> 
-    
-        <section>
-          <Numbers/>
-        </section>
-         
-      
-        </>
-      )
-    
-    }
-    export default App
+const App = () => {
+  return (
+    <>
+      <header>
+        <Navbar />
+
+        <main>
+          <Routes>
+            <Route path="/" element={<Homepage />} />
+            <Route path="/SERVICE" element={<String />} />
+            <Route path="/ABOUT" element={<Number />} />
+            <Route path="/PRODUCT" element={<Boolean />} />
+          </Routes>
+        </main>
+      </header>
+    </>
+  );
+};
+
+export default App;
